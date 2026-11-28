@@ -1,5 +1,32 @@
 const dictionaryData = [
   {
+    "timestamp": "29:34",
+    "original": "N：ニュートラル",
+    "reading": "ネバー",
+    "context": "",
+    "videoTitle": "11/21【 妹に運転を教える 】長女なので優しく教えてみせます！！！長女なので！！！【 真白猫ミミィ / VTuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=6SjSqQ105cA&t=1774s",
+    "date": "2026/11/21"
+  },
+  {
+    "timestamp": "52:52",
+    "original": "VRAM",
+    "reading": "ブラムー",
+    "context": "",
+    "videoTitle": "11/21【 妹に運転を教える 】長女なので優しく教えてみせます！！！長女なので！！！【 真白猫ミミィ / VTuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=6SjSqQ105cA&t=3172s",
+    "date": "2026/11/21"
+  },
+  {
+    "timestamp": "1:23:46",
+    "original": "思し召し",
+    "reading": "おもしめし",
+    "context": "",
+    "videoTitle": "11/20【 歌枠 / KARAOKE 】今年2回目の歌枠で超絶緊張しています！！！【 真白猫ミミィ / VTuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=JpquB75cL2Q&t=5026s",
+    "date": "2026/11/20"
+  },
+  {
     "timestamp": "35:06",
     "original": "寺後区",
     "reading": "てらごく",
