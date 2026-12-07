@@ -1,5 +1,23 @@
 const dictionaryData = [
   {
+    "timestamp": "2:33:16",
+    "original": "署名",
+    "reading": "ちょめい",
+    "context": "",
+    "videoTitle": "12/4【 呪ショッピング 】よ～し！自分へのご褒美買っちゃうぞ～🎶【 真白猫ミミィ / VTuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=2aBbqLVgvW8&t=9196s",
+    "date": "2026/12/04"
+  },
+  {
+    "timestamp": "5:34:10",
+    "original": "看取る",
+    "reading": "かんどる",
+    "context": "",
+    "videoTitle": "11/29【 昼活 / 雑談 】明日から3日間お休みいただきます🙏 おやすみ前にたくさんお話しよ！恋愛究極の2択シートにも挑戦したい🔥初見さん・ROM勢さんも大歓迎◎【 真白猫ミミィ / VTuber",
+    "videoUrl": "https://www.youtube.com/watch?v=a3KTv8WUMcQ&t=20050s",
+    "date": "2026/11/29"
+  },
+  {
     "timestamp": "29:34",
     "original": "N：ニュートラル",
     "reading": "ネバー",
