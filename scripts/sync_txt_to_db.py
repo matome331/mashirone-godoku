@@ -19,6 +19,9 @@ import os
 import re
 import sys
 from datetime import datetime
+from pathlib import Path
+from collections import defaultdict
+import unicodedata
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if PROJECT_ROOT not in sys.path:
@@ -142,6 +145,7 @@ def parse_refined_file(refined_path, excluded_video_ids):
                 }
             )
 
+    errors.extend(source_conflicts(publish_items, Path(PROJECT_ROOT)))
     if errors:
         preview = "\n".join(f"  - {err}" for err in errors[:20])
         extra = "" if len(errors) <= 20 else f"\n  ...ほか {len(errors) - 20} 件"
@@ -163,6 +167,41 @@ def get_seconds(timestamp):
     except ValueError:
         pass
     raise ValueError(f"不正なタイムスタンプ: {timestamp}")
+
+
+def source_conflicts(items, root):
+    """Reject timestamp transfers backed by another video's exact comment."""
+    sources = defaultdict(set)
+
+    def key(seconds, reading, original):
+        return (seconds, *(unicodedata.normalize("NFKC", x).strip()
+                           for x in (reading, original)))
+
+    def index(video_id, text):
+        for line in text.splitlines():
+            match = re.match(r"\s*(\d{1,2}:\d{2}(?::\d{2})?)\s*[-–]?\s*", line)
+            if not match:
+                continue
+            seconds = get_seconds(match[1])
+            for reading, original in re.findall(
+                r"([^（()）]+)[（(]([^）)]+)[）)]", line[match.end():]
+            ):
+                sources[key(seconds, reading, original)].add(video_id)
+
+    archive = root / "mimy_archive_all" / "_all_comments.json"
+    for comment in json.loads(archive.read_bytes()):
+        index(comment["video_id"], comment["text"])
+    for path in (root / "review_comments").glob("*.json"):
+        review = json.loads(path.read_bytes())
+        for comment in review.get("comments", []):
+            index(review["video_id"], comment["text"])
+
+    for item in items:
+        ts, reading, original = (item[k] for k in ("timestamp", "reading", "original"))
+        ids = sources.get(key(get_seconds(ts), reading, original))
+        if ids and item["video_id"] not in ids:
+            yield (f"配信ID不一致: {item['video_id']} {ts} {reading}（{original}）"
+                   f" | 元コメント: {', '.join(sorted(ids))}")
 
 
 def build_web_list(publish_items):

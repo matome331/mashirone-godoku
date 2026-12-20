@@ -4095,12 +4095,30 @@ const dictionaryData = [
     "date": "2026/02/18"
   },
   {
+    "timestamp": "3:07:30",
+    "original": "使者",
+    "reading": "しと",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】おはよう300人目標☀️関西弁でまったりお話してます！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=DgMQ-FgFkco&t=11250s",
+    "date": "2026/02/18"
+  },
+  {
     "timestamp": "3:08:13",
     "original": "指環",
     "reading": "しかん",
     "context": "",
     "videoTitle": "【 朝活 / 雑談 】おはよう300人目標☀️関西弁でまったりお話してます！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=DgMQ-FgFkco&t=11293s",
+    "date": "2026/02/18"
+  },
+  {
+    "timestamp": "3:30:30",
+    "original": "天城越え",
+    "reading": "あましろごえ",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】おはよう300人目標☀️関西弁でまったりお話してます！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=DgMQ-FgFkco&t=12630s",
     "date": "2026/02/18"
   },
   {
@@ -4239,6 +4257,24 @@ const dictionaryData = [
     "date": "2026/02/12"
   },
   {
+    "timestamp": "2:10:42",
+    "original": "油田",
+    "reading": "あぶらた",
+    "context": "",
+    "videoTitle": "【 雑談 】メンバーシップ開設2周年✨️新バッジお披露目あり✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=6L0E5unORQ4&t=7842s",
+    "date": "2026/02/12"
+  },
+  {
+    "timestamp": "2:25:14",
+    "original": "承太郎",
+    "reading": "しょうたろう",
+    "context": "",
+    "videoTitle": "【 雑談 】メンバーシップ開設2周年✨️新バッジお披露目あり✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=6L0E5unORQ4&t=8714s",
+    "date": "2026/02/12"
+  },
+  {
     "timestamp": "2:38:37",
     "original": "強硬",
     "reading": "きょうじん",
@@ -4326,6 +4362,15 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 朝活 / 雑談 】おはよう×1円と初見さん×5円と高評価×1円でランチ代決定！？ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=Zw7NZlWXBKo&t=10013s",
+    "date": "2026/02/11"
+  },
+  {
+    "timestamp": "2:54:07",
+    "original": "神田",
+    "reading": "かみだ",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】おはよう×1円と初見さん×5円と高評価×1円でランチ代決定！？ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=Zw7NZlWXBKo&t=10447s",
     "date": "2026/02/11"
   },
   {
@@ -4428,6 +4473,15 @@ const dictionaryData = [
     "date": "2026/02/08"
   },
   {
+    "timestamp": "2:27:34",
+    "original": "回覧板",
+    "reading": "かんらんばん",
+    "context": "",
+    "videoTitle": "【 耐久 / 雑談 】初見さん30→50人→80人耐久☀️関西弁でまったりお話してます！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=GEeGp2UqGKE&t=8854s",
+    "date": "2026/02/08"
+  },
+  {
     "timestamp": "3:34:20",
     "original": "河内",
     "reading": "かうち",
@@ -4464,6 +4518,15 @@ const dictionaryData = [
     "date": "2026/02/08"
   },
   {
+    "timestamp": "1:19:14",
+    "original": "取り繕う",
+    "reading": "とりまとう",
+    "context": "",
+    "videoTitle": "【 利用規約に同意したい 】祝！クラシックモード第12条クリア✨️カジュアルモードでドキドキアクションゲームもクリアできました✨️本当にありがとう～！！！【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=HAO2jRe5bzQ&t=4754s",
+    "date": "2026/02/07"
+  },
+  {
     "timestamp": "1:37:47",
     "original": "拒む",
     "reading": "はばむ",
@@ -4479,6 +4542,15 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 利用規約に同意したい 】祝！クラシックモード第12条クリア✨️カジュアルモードでドキドキアクションゲームもクリアできました✨️本当にありがとう～！！！【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=HAO2jRe5bzQ&t=6574s",
+    "date": "2026/02/07"
+  },
+  {
+    "timestamp": "2:27:20",
+    "original": "木魚",
+    "reading": "きざかな",
+    "context": "",
+    "videoTitle": "【 利用規約に同意したい 】祝！クラシックモード第12条クリア✨️カジュアルモードでドキドキアクションゲームもクリアできました✨️本当にありがとう～！！！【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=HAO2jRe5bzQ&t=8840s",
     "date": "2026/02/07"
   },
   {
@@ -4536,6 +4608,15 @@ const dictionaryData = [
     "date": "2026/02/04"
   },
   {
+    "timestamp": "2:05:16",
+    "original": "化学繊維",
+    "reading": "かがくけん",
+    "context": "",
+    "videoTitle": "【 雑談 】挨拶250人目標☀️まったり関西弁でお話してます！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=bFGPfsXV-KI&t=7516s",
+    "date": "2026/02/04"
+  },
+  {
     "timestamp": "2:06:07",
     "original": "黒部ダム",
     "reading": "こくべ",
@@ -4545,21 +4626,21 @@ const dictionaryData = [
     "date": "2026/02/04"
   },
   {
+    "timestamp": "2:06:47",
+    "original": "黒部",
+    "reading": "こくべ",
+    "context": "",
+    "videoTitle": "【 雑談 】挨拶250人目標☀️まったり関西弁でお話してます！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=bFGPfsXV-KI&t=7607s",
+    "date": "2026/02/04"
+  },
+  {
     "timestamp": "2:32:16",
     "original": "平米",
     "reading": "べいまい",
     "context": "",
     "videoTitle": "【 雑談 】挨拶250人目標☀️まったり関西弁でお話してます！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=bFGPfsXV-KI&t=9136s",
-    "date": "2026/02/04"
-  },
-  {
-    "timestamp": "2:54:07",
-    "original": "神田",
-    "reading": "かみだ",
-    "context": "",
-    "videoTitle": "【 雑談 】挨拶250人目標☀️まったり関西弁でお話してます！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=bFGPfsXV-KI&t=10447s",
     "date": "2026/02/04"
   },
   {
@@ -4632,6 +4713,15 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 耐久 / 雑談 】初見さん20→82人耐久☀️2月最初の挨拶ください！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=2pnf9Gromq0&t=7276s",
+    "date": "2026/02/01"
+  },
+  {
+    "timestamp": "2:05:01",
+    "original": "辻斬り",
+    "reading": "じんぎり",
+    "context": "",
+    "videoTitle": "【 耐久 / 雑談 】初見さん20→82人耐久☀️2月最初の挨拶ください！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=2pnf9Gromq0&t=7501s",
     "date": "2026/02/01"
   },
   {
@@ -4734,12 +4824,30 @@ const dictionaryData = [
     "date": "2026/01/31"
   },
   {
+    "timestamp": "55:06",
+    "original": "管轄",
+    "reading": "かんがい",
+    "context": "",
+    "videoTitle": "【 晩酌 / 雑談 】お酒呑みながら関西弁でまったりお話してます🌸初見さん・ROM勢さんも大歓迎！【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=VVPH0eLBBzQ&t=3306s",
+    "date": "2026/01/29"
+  },
+  {
     "timestamp": "1:29:27",
     "original": "日本盛",
     "reading": "にほんもり",
     "context": "",
     "videoTitle": "【 晩酌 / 雑談 】お酒呑みながら関西弁でまったりお話してます🌸初見さん・ROM勢さんも大歓迎！【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=VVPH0eLBBzQ&t=5367s",
+    "date": "2026/01/29"
+  },
+  {
+    "timestamp": "1:34:24",
+    "original": "豚足",
+    "reading": "ぶたあし",
+    "context": "",
+    "videoTitle": "【 晩酌 / 雑談 】お酒呑みながら関西弁でまったりお話してます🌸初見さん・ROM勢さんも大歓迎！【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=VVPH0eLBBzQ&t=5664s",
     "date": "2026/01/29"
   },
   {
@@ -5607,6 +5715,15 @@ const dictionaryData = [
     "date": "2025/12/21"
   },
   {
+    "timestamp": "1:45:26",
+    "original": "練成",
+    "reading": "ねんせい",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】おはよう×1円と初見さん×5円と高評価×1円でランチ代決定！？ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=E4MuFSWWio4&t=6326s",
+    "date": "2025/12/20"
+  },
+  {
     "timestamp": "2:19:17",
     "original": "出世魚",
     "reading": "しゅっせさかな",
@@ -5641,15 +5758,6 @@ const dictionaryData = [
     "videoTitle": "【 朝活 / 雑談 】おはよう×1円と初見さん×5円と高評価×1円でランチ代決定！？ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=E4MuFSWWio4&t=13493s",
     "date": "2025/12/20"
-  },
-  {
-    "timestamp": "1:34:24",
-    "original": "豚足",
-    "reading": "ぶたあし",
-    "context": "",
-    "videoTitle": "【 ウェブポン / 雑談 】お酒を呑みながら自分のガチャを20連回す晩酌配信🍶✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=-f4-NxEJsZM&t=5664s",
-    "date": "2025/12/17"
   },
   {
     "timestamp": "1:34:24",
@@ -5749,6 +5857,15 @@ const dictionaryData = [
     "videoTitle": "【 雑談 】初見さん20人耐久☀️お昼にまったりお話しよ～！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=BMxyW3Fraes&t=13356s",
     "date": "2025/12/14"
+  },
+  {
+    "timestamp": "1:09:12",
+    "original": "遠出",
+    "reading": "えんしゅつ",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】挨拶＆初見さんの人数だけステッパー回数が増える！？ROM勢さんも大歓迎☀️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=gPS4OfE-dVM&t=4152s",
+    "date": "2025/12/13"
   },
   {
     "timestamp": "1:50:37",
@@ -5877,6 +5994,15 @@ const dictionaryData = [
     "date": "2025/12/11"
   },
   {
+    "timestamp": "1:21:51",
+    "original": "終の棲家",
+    "reading": "つかのま",
+    "context": "",
+    "videoTitle": "【 デテイケ - GetOut - 】恐怖の廃墟にカメラを設置しに行きます…【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=C_ni_Moaf-o&t=4911s",
+    "date": "2025/12/11"
+  },
+  {
     "timestamp": "1:29:33",
     "original": "旨",
     "reading": "うま",
@@ -5901,6 +6027,15 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 デテイケ - GetOut - 】恐怖の廃墟にカメラを設置しに行きます…【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=C_ni_Moaf-o&t=6347s",
+    "date": "2025/12/11"
+  },
+  {
+    "timestamp": "2:08:35",
+    "original": "不履行",
+    "reading": "ふふぎょう",
+    "context": "",
+    "videoTitle": "【 デテイケ - GetOut - 】恐怖の廃墟にカメラを設置しに行きます…【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=C_ni_Moaf-o&t=7715s",
     "date": "2025/12/11"
   },
   {
@@ -5937,15 +6072,6 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 雑談 】今週最初の夜配信🌟今日もまったりお話しよ～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=PKJbqBKjQw4&t=5904s",
-    "date": "2025/12/10"
-  },
-  {
-    "timestamp": "1:45:26",
-    "original": "練成",
-    "reading": "ねんせい",
-    "context": "",
-    "videoTitle": "【 雑談 】今週最初の夜配信🌟今日もまったりお話しよ～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=PKJbqBKjQw4&t=6326s",
     "date": "2025/12/10"
   },
   {
@@ -6102,12 +6228,30 @@ const dictionaryData = [
     "date": "2025/12/05"
   },
   {
+    "timestamp": "2:26:06",
+    "original": "背表紙",
+    "reading": "せひょうし",
+    "context": "",
+    "videoTitle": "【 晩酌 / 雑談 】お酒呑みながらまったり雑談！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=ZAQpf6Q1HFA&t=8766s",
+    "date": "2025/12/05"
+  },
+  {
     "timestamp": "2:33:51",
     "original": "絶版",
     "reading": "ぜつばん",
     "context": "",
     "videoTitle": "【 晩酌 / 雑談 】お酒呑みながらまったり雑談！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=ZAQpf6Q1HFA&t=9231s",
+    "date": "2025/12/05"
+  },
+  {
+    "timestamp": "2:34:01",
+    "original": "古書",
+    "reading": "ふるしょ",
+    "context": "",
+    "videoTitle": "【 晩酌 / 雑談 】お酒呑みながらまったり雑談！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=ZAQpf6Q1HFA&t=9241s",
     "date": "2025/12/05"
   },
   {
@@ -6156,6 +6300,15 @@ const dictionaryData = [
     "date": "2025/12/03"
   },
   {
+    "timestamp": "50:25",
+    "original": "賽の目",
+    "reading": "なんとかのめ",
+    "context": "",
+    "videoTitle": "【 雑談 】みんなに「おかえり」言いたい雑談配信🌟初見さん・ROM勢さんも大歓迎！【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=VPFU_uTCnsI&t=3025s",
+    "date": "2025/12/03"
+  },
+  {
     "timestamp": "1:00:25",
     "original": "潜水艦",
     "reading": "しんすいかん",
@@ -6189,6 +6342,24 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 雑談 】みんなに「おかえり」言いたい雑談配信🌟初見さん・ROM勢さんも大歓迎！【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=VPFU_uTCnsI&t=7096s",
+    "date": "2025/12/03"
+  },
+  {
+    "timestamp": "2:41:57",
+    "original": "麻布十番",
+    "reading": "まふ",
+    "context": "",
+    "videoTitle": "【 雑談 】みんなに「おかえり」言いたい雑談配信🌟初見さん・ROM勢さんも大歓迎！【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=VPFU_uTCnsI&t=9717s",
+    "date": "2025/12/03"
+  },
+  {
+    "timestamp": "3:00:30",
+    "original": "始祖",
+    "reading": "しなんとか",
+    "context": "",
+    "videoTitle": "【 雑談 】みんなに「おかえり」言いたい雑談配信🌟初見さん・ROM勢さんも大歓迎！【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=VPFU_uTCnsI&t=10830s",
     "date": "2025/12/03"
   },
   {
@@ -6255,6 +6426,15 @@ const dictionaryData = [
     "date": "2025/11/28"
   },
   {
+    "timestamp": "3:57:36",
+    "original": "衝動",
+    "reading": "しょうげき",
+    "context": "",
+    "videoTitle": "【 THE SUSHI HOUSE 】久しぶりのホラゲに挑戦！寿司屋さんのアルバイト始めました🍣【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=ZTxvrRR94ss&t=14256s",
+    "date": "2025/11/28"
+  },
+  {
     "timestamp": "3:59:07",
     "original": "潜伏",
     "reading": "せんざい",
@@ -6291,6 +6471,15 @@ const dictionaryData = [
     "date": "2025/11/28"
   },
   {
+    "timestamp": "1:01:27",
+    "original": "神田川",
+    "reading": "かねだがわ",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】挨拶300人目標☀️通勤通学や作業のおともに！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=2tZQpQXTqdg&t=3687s",
+    "date": "2025/11/28"
+  },
+  {
     "timestamp": "2:13:33",
     "original": "発足",
     "reading": "はっそく",
@@ -6324,6 +6513,15 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 朝活 / 雑談 】初見さん20人＆おはよう300→350人目標☀️今日もまったりお話しよ～！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=CFMv1Ww8oYw&t=5312s",
+    "date": "2025/11/27"
+  },
+  {
+    "timestamp": "2:01:25",
+    "original": "お歳暮",
+    "reading": "おせち",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】初見さん20人＆おはよう300→350人目標☀️今日もまったりお話しよ～！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=CFMv1Ww8oYw&t=7285s",
     "date": "2025/11/27"
   },
   {
@@ -6400,15 +6598,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "2:01:25",
-    "original": "お歳暮",
-    "reading": "おせち",
-    "context": "",
-    "videoTitle": "【 雑談 】はじめての平日昼まったり雑談☀️作業や勉強のおともに✨️初見さん・ROM勢さんも大歓迎！【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=40waZl31ibY&t=7285s",
-    "date": "2025/11/26"
-  },
-  {
-    "timestamp": "2:01:25",
     "original": "砥石",
     "reading": "やすり",
     "context": "",
@@ -6450,6 +6639,15 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 昼活 / 雑談 】挨拶300人目標☀️今日もまったりお話しよ～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=aQJ4FTVTw9k&t=3177s",
+    "date": "2025/11/24"
+  },
+  {
+    "timestamp": "59:24",
+    "original": "最大手",
+    "reading": "さいだいて",
+    "context": "",
+    "videoTitle": "【 昼活 / 雑談 】挨拶300人目標☀️今日もまったりお話しよ～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=aQJ4FTVTw9k&t=3564s",
     "date": "2025/11/24"
   },
   {
@@ -6633,6 +6831,15 @@ const dictionaryData = [
     "date": "2025/11/20"
   },
   {
+    "timestamp": "1:43:22",
+    "original": "旗魚鮪",
+    "reading": "はたけ",
+    "context": "",
+    "videoTitle": "【 漢字でGO! 】半年ぶりに挑戦！この半年間で成長した漢字力を見てください【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=UfofUSN1NVE&t=6202s",
+    "date": "2025/11/20"
+  },
+  {
     "timestamp": "1:47:55",
     "original": "成就",
     "reading": "せいじゅ",
@@ -6642,21 +6849,21 @@ const dictionaryData = [
     "date": "2025/11/20"
   },
   {
+    "timestamp": "1:50:57",
+    "original": "今昔物語",
+    "reading": "こんじき",
+    "context": "",
+    "videoTitle": "【 漢字でGO! 】半年ぶりに挑戦！この半年間で成長した漢字力を見てください【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=UfofUSN1NVE&t=6657s",
+    "date": "2025/11/20"
+  },
+  {
     "timestamp": "2:02:05",
     "original": "鳳蓮草",
     "reading": "おおとりれんぐさ",
     "context": "",
     "videoTitle": "【 漢字でGO! 】半年ぶりに挑戦！この半年間で成長した漢字力を見てください【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=UfofUSN1NVE&t=7325s",
-    "date": "2025/11/20"
-  },
-  {
-    "timestamp": "2:06:47",
-    "original": "黒部",
-    "reading": "こくべ",
-    "context": "",
-    "videoTitle": "【 漢字でGO! 】半年ぶりに挑戦！この半年間で成長した漢字力を見てください【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=UfofUSN1NVE&t=7607s",
     "date": "2025/11/20"
   },
   {
@@ -6760,15 +6967,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "3:07:30",
-    "original": "使者",
-    "reading": "しと",
-    "context": "",
-    "videoTitle": "【 漢字でGO! 】半年ぶりに挑戦！この半年間で成長した漢字力を見てください【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=UfofUSN1NVE&t=11250s",
-    "date": "2025/11/20"
-  },
-  {
-    "timestamp": "3:07:30",
     "original": "不撓不屈",
     "reading": "ふふんふくつ",
     "context": "",
@@ -6804,12 +7002,30 @@ const dictionaryData = [
     "date": "2025/11/20"
   },
   {
+    "timestamp": "1:51:05",
+    "original": "夕陽",
+    "reading": "ゆうび",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】おはよう350人目標☀️今日もまったりお話しよ～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=Vp3y3BqJX8c&t=6665s",
+    "date": "2025/11/19"
+  },
+  {
     "timestamp": "2:20:56",
     "original": "蓬莱",
     "reading": "ほうさい",
     "context": "",
     "videoTitle": "【 朝活 / 雑談 】おはよう350人目標☀️今日もまったりお話しよ～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=Vp3y3BqJX8c&t=8456s",
+    "date": "2025/11/19"
+  },
+  {
+    "timestamp": "2:28:36",
+    "original": "酒器",
+    "reading": "さけうつわ",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】おはよう350人目標☀️今日もまったりお話しよ～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=Vp3y3BqJX8c&t=8916s",
     "date": "2025/11/19"
   },
   {
@@ -6885,6 +7101,15 @@ const dictionaryData = [
     "date": "2025/11/18"
   },
   {
+    "timestamp": "2:16:33",
+    "original": "不躾",
+    "reading": "ふびん",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】おはよう300人目標☀️今週最初のおはようください！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=2CIRCXsMCcw&t=8193s",
+    "date": "2025/11/18"
+  },
+  {
     "timestamp": "2:40:29",
     "original": "誠実",
     "reading": "せつじつ",
@@ -6948,6 +7173,15 @@ const dictionaryData = [
     "date": "2025/11/16"
   },
   {
+    "timestamp": "57:31",
+    "original": "登場",
+    "reading": "とうぞう",
+    "context": "",
+    "videoTitle": "【 おにぎり屋さんシミュレーター 】おにぎり食べたい…おにぎり食べたい……🍙【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=pLfKJpiRxFA&t=3451s",
+    "date": "2025/11/15"
+  },
+  {
     "timestamp": "2:12:04",
     "original": "適宜",
     "reading": "てきせきおん",
@@ -6963,15 +7197,6 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 朝活 / 雑談 】挨拶300人目標☀️今日もまったりお話しよ～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=qM78xG4nB0Y&t=2972s",
-    "date": "2025/11/12"
-  },
-  {
-    "timestamp": "57:31",
-    "original": "登場",
-    "reading": "とうぞう",
-    "context": "",
-    "videoTitle": "【 朝活 / 雑談 】挨拶300人目標☀️今日もまったりお話しよ～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=qM78xG4nB0Y&t=3451s",
     "date": "2025/11/12"
   },
   {
@@ -7110,6 +7335,15 @@ const dictionaryData = [
     "date": "2025/11/07"
   },
   {
+    "timestamp": "2:18:55",
+    "original": "玄人",
+    "reading": "くらうと",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】あと5人挨拶お待ちしてます🙇‍♀️おはよう300人目標☀️関西弁でまったりお話してます！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=MRPXaZBGRgU&t=8335s",
+    "date": "2025/11/07"
+  },
+  {
     "timestamp": "39:31",
     "original": "勇猛果敢",
     "reading": "ゆうもつかじゅつ",
@@ -7192,20 +7426,20 @@ const dictionaryData = [
   },
   {
     "timestamp": "3:00:30",
-    "original": "始祖",
-    "reading": "しなんとか",
+    "original": "暗喩",
+    "reading": "ひゆ",
     "context": "",
     "videoTitle": "【 夜活 / 雑談 】寝る前に少しお話しよ～🌙初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=NEdeIuStl3w&t=10830s",
     "date": "2025/11/03"
   },
   {
-    "timestamp": "3:00:30",
-    "original": "暗喩",
-    "reading": "ひゆ",
+    "timestamp": "3:24:23",
+    "original": "勇猛果敢",
+    "reading": "ゆうもつかじつ",
     "context": "",
     "videoTitle": "【 夜活 / 雑談 】寝る前に少しお話しよ～🌙初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=NEdeIuStl3w&t=10830s",
+    "videoUrl": "https://www.youtube.com/watch?v=NEdeIuStl3w&t=12263s",
     "date": "2025/11/03"
   },
   {
@@ -7251,6 +7485,15 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 飲酒 / 雑談 】ハッピーハロウィン🎃✨️お酒呑むぞ～！！！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=MTaIjpvyMho&t=5739s",
+    "date": "2025/10/31"
+  },
+  {
+    "timestamp": "1:39:44",
+    "original": "東奔",
+    "reading": "とうほう",
+    "context": "",
+    "videoTitle": "【 飲酒 / 雑談 】ハッピーハロウィン🎃✨️お酒呑むぞ～！！！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=MTaIjpvyMho&t=5984s",
     "date": "2025/10/31"
   },
   {
@@ -7470,6 +7713,15 @@ const dictionaryData = [
     "date": "2025/10/22"
   },
   {
+    "timestamp": "2:55:47",
+    "original": "連日",
+    "reading": "れんにち",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】おはよう300人目標☀️今日もまったりお話しよ～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=NZDXXAwPcyk&t=10547s",
+    "date": "2025/10/22"
+  },
+  {
     "timestamp": "3:44:48",
     "original": "空転",
     "reading": "からてん",
@@ -7624,15 +7876,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "2:34:01",
-    "original": "古書",
-    "reading": "ふるしょ",
-    "context": "",
-    "videoTitle": "【 朝活 / 雑談 】おはよう×1円と初見さん×5円と高評価×1円でランチ代決定！？ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=Ts1_kiAvSlc&t=9241s",
-    "date": "2025/10/18"
-  },
-  {
-    "timestamp": "2:34:01",
     "original": "一山",
     "reading": "いちやま",
     "context": "",
@@ -7773,6 +8016,15 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 ノロイヅキ / 呪イ憑キ】動画の場所を探し出さないと…！？【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=cI8yaCSXOEU&t=10992s",
+    "date": "2025/10/16"
+  },
+  {
+    "timestamp": "3:36:25",
+    "original": "遷移",
+    "reading": "けんい",
+    "context": "",
+    "videoTitle": "【 ノロイヅキ / 呪イ憑キ】動画の場所を探し出さないと…！？【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=cI8yaCSXOEU&t=12985s",
     "date": "2025/10/16"
   },
   {
@@ -7984,15 +8236,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "2:28:36",
-    "original": "酒器",
-    "reading": "さけうつわ",
-    "context": "",
-    "videoTitle": "【 JSP -日本事故物件監視協会- 】実在する事故物件を監視していきます【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=qSWNSK6dPAw&t=8916s",
-    "date": "2025/10/09"
-  },
-  {
-    "timestamp": "2:28:36",
     "original": "貴殿",
     "reading": "きどの",
     "context": "",
@@ -8128,15 +8371,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "2:18:55",
-    "original": "玄人",
-    "reading": "くらうと",
-    "context": "",
-    "videoTitle": "【 飲酒 / 雑談 】3日ぶりの配信だ～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=QPkQk1ki1cw&t=8335s",
-    "date": "2025/10/05"
-  },
-  {
-    "timestamp": "2:18:55",
     "original": "緑化",
     "reading": "みどりか",
     "context": "",
@@ -8245,15 +8479,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "1:21:51",
-    "original": "終の棲家",
-    "reading": "つかのま",
-    "context": "",
-    "videoTitle": "【 朝活 / 雑談 】初見さん10人＆おはよう350人目標☀️関西弁でまったりお話ししてます！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=XR6_YbcQQrQ&t=4911s",
-    "date": "2025/09/27"
-  },
-  {
-    "timestamp": "1:21:51",
     "original": "派閥",
     "reading": "はとう",
     "context": "",
@@ -8331,15 +8556,6 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 朝活 / 雑談 】初見さん5人＆おはよう300目標☀️関西弁でまったりお話ししてます！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=Wx77baKgmRU&t=12957s",
-    "date": "2025/09/24"
-  },
-  {
-    "timestamp": "3:57:36",
-    "original": "衝動",
-    "reading": "しょうげき",
-    "context": "",
-    "videoTitle": "【 朝活 / 雑談 】初見さん5人＆おはよう300目標☀️関西弁でまったりお話ししてます！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=Wx77baKgmRU&t=14256s",
     "date": "2025/09/24"
   },
   {
@@ -8539,6 +8755,15 @@ const dictionaryData = [
     "videoTitle": "【 朝活 / 雑談 】初見さん10人＆おはよう300人目標☀️みんなのお名前呼ばせてください～！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=qtdweBB_fMQ&t=9253s",
     "date": "2025/09/19"
+  },
+  {
+    "timestamp": "24:32",
+    "original": "誓約",
+    "reading": "けいやく",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】初見さん10人＆おはよう400人目標☀️今日もまったりお話ししよ～！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=Ji2vevlgS70&t=1472s",
+    "date": "2025/09/18"
   },
   {
     "timestamp": "24:36",
@@ -8893,15 +9118,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "2:05:16",
-    "original": "化学繊維",
-    "reading": "かがくけん",
-    "context": "",
-    "videoTitle": "【 飲酒 / 雑談 】初見さん10人＆挨拶300人目標☀️新衣装ではじめての飲酒配信！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=FAAIOJeSw1M&t=7516s",
-    "date": "2025/08/31"
-  },
-  {
-    "timestamp": "2:05:16",
     "original": "心得",
     "reading": "しんとく",
     "context": "",
@@ -8974,15 +9190,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "3:36:25",
-    "original": "遷移",
-    "reading": "けんい",
-    "context": "",
-    "videoTitle": "【 朝活 / 雑談 】おはよう×1円と初見さん×5円と高評価×1円でランチ代決定！？ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=CxJWHfP36mY&t=12985s",
-    "date": "2025/08/30"
-  },
-  {
-    "timestamp": "3:36:25",
     "original": "法被",
     "reading": "ほうひ",
     "context": "",
@@ -8997,6 +9204,15 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 朝活 / 雑談 】初見さん10人＆おはよう350人目標☀️まったりお話ししよ～！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=HXBbz9IjLWk&t=10777s",
+    "date": "2025/08/28"
+  },
+  {
+    "timestamp": "3:04:41",
+    "original": "叶 匠壽庵",
+    "reading": "かなえたくあん",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】初見さん10人＆おはよう350人目標☀️まったりお話ししよ～！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=HXBbz9IjLWk&t=11081s",
     "date": "2025/08/28"
   },
   {
@@ -9171,12 +9387,30 @@ const dictionaryData = [
     "date": "2025/08/14"
   },
   {
+    "timestamp": "57:02",
+    "original": "築地市場",
+    "reading": "きくち",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】初見さん10人＆おはよう300人目標☀️関西弁でまったりお話ししてます！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=m0DNgRebrGc&t=3422s",
+    "date": "2025/08/13"
+  },
+  {
     "timestamp": "1:13:45",
     "original": "老朽化",
     "reading": "ろうはいか",
     "context": "",
     "videoTitle": "【 朝活 / 雑談 】初見さん10人＆おはよう300人目標☀️関西弁でまったりお話ししてます！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=m0DNgRebrGc&t=4425s",
+    "date": "2025/08/13"
+  },
+  {
+    "timestamp": "1:46:37",
+    "original": "元帥",
+    "reading": "げんし",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】初見さん10人＆おはよう300人目標☀️関西弁でまったりお話ししてます！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=m0DNgRebrGc&t=6397s",
     "date": "2025/08/13"
   },
   {
@@ -9208,29 +9442,11 @@ const dictionaryData = [
   },
   {
     "timestamp": "50:25",
-    "original": "賽の目",
-    "reading": "なんとかのめ",
-    "context": "",
-    "videoTitle": "【 朝活 / 雑談 】初見さん10人＆おはよう300人目標☀️みんなのお名前呼ばせてください～！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=vhsN5moh9cA&t=3025s",
-    "date": "2025/08/12"
-  },
-  {
-    "timestamp": "50:25",
     "original": "穴埋め",
     "reading": "あなり",
     "context": "",
     "videoTitle": "【 朝活 / 雑談 】初見さん10人＆おはよう300人目標☀️みんなのお名前呼ばせてください～！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=vhsN5moh9cA&t=3025s",
-    "date": "2025/08/12"
-  },
-  {
-    "timestamp": "57:02",
-    "original": "築地市場",
-    "reading": "きくち",
-    "context": "",
-    "videoTitle": "【 朝活 / 雑談 】初見さん10人＆おはよう300人目標☀️みんなのお名前呼ばせてください～！ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=vhsN5moh9cA&t=3422s",
     "date": "2025/08/12"
   },
   {
@@ -9330,6 +9546,15 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 朝活 / 雑談 】おはよう×1円と初見さん×5円と高評価×1円でランチ代決定！？ROM勢さんも大歓迎です✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=5DcbrhucGWE&t=8220s",
+    "date": "2025/08/09"
+  },
+  {
+    "timestamp": "2:57:16",
+    "original": "既出",
+    "reading": "きで",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】おはよう×1円と初見さん×5円と高評価×1円でランチ代決定！？ROM勢さんも大歓迎です✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=5DcbrhucGWE&t=10636s",
     "date": "2025/08/09"
   },
   {
@@ -9703,15 +9928,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "2:10:42",
-    "original": "油田",
-    "reading": "あぶらた",
-    "context": "",
-    "videoTitle": "【 朝活 / 雑談 】おはよう350→400人目標☀️8月最初のおはようください～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=54ct20BTB6Y&t=7842s",
-    "date": "2025/08/01"
-  },
-  {
-    "timestamp": "2:10:42",
     "original": "一房",
     "reading": "いちぼう",
     "context": "",
@@ -9771,6 +9987,15 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 朝活 / 雑談 】おはよう400人目標☀️関西弁でまったりお話してます～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=P0xgNybSszM&t=7720s",
+    "date": "2025/07/31"
+  },
+  {
+    "timestamp": "3:07:03",
+    "original": "alien",
+    "reading": "あれん",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】おはよう400人目標☀️関西弁でまったりお話してます～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=P0xgNybSszM&t=11223s",
     "date": "2025/07/31"
   },
   {
@@ -9888,6 +10113,15 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 朝活 / 雑談 】おはよう350人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=yzBZr3-lco4&t=8940s",
+    "date": "2025/07/22"
+  },
+  {
+    "timestamp": "2:43:46",
+    "original": "自生",
+    "reading": "じしょう",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】おはよう350人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=yzBZr3-lco4&t=9826s",
     "date": "2025/07/22"
   },
   {
@@ -10035,6 +10269,15 @@ const dictionaryData = [
     "date": "2025/07/18"
   },
   {
+    "timestamp": "1:21:41",
+    "original": "暦",
+    "reading": "れき",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】おはよう300人目標☀️今日もまったりお話しよ～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=qp6q9cdC8sA&t=4901s",
+    "date": "2025/07/18"
+  },
+  {
     "timestamp": "2:35:23",
     "original": "米国",
     "reading": "べいくに",
@@ -10068,6 +10311,15 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 朝活 / 雑談 】おはよう350人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=jHzu8MaOdIs&t=8596s",
+    "date": "2025/07/17"
+  },
+  {
+    "timestamp": "2:48:45",
+    "original": "段階",
+    "reading": "かいだん",
+    "context": "",
+    "videoTitle": "【 朝活 / 雑談 】おはよう350人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=jHzu8MaOdIs&t=10125s",
     "date": "2025/07/17"
   },
   {
@@ -10159,15 +10411,6 @@ const dictionaryData = [
     "videoTitle": "【 朝活 / 雑談 】おはよう300人目標☀️今日もまったりお話しよ～！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=vc-lmHCDKQs&t=7344s",
     "date": "2025/07/11"
-  },
-  {
-    "timestamp": "2:41:57",
-    "original": "麻布十番",
-    "reading": "まふ",
-    "context": "",
-    "videoTitle": "【 朝活 / 雑談 】おはよう300人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=ySQBnTZdXCE&t=9717s",
-    "date": "2025/07/08"
   },
   {
     "timestamp": "2:41:57",
@@ -10347,15 +10590,6 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "【 朝活 / 雑談 】 おはよう300人目標☀️7月最初のおはよう言わせてください！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=o1d_wCv96sc&t=6911s",
-    "date": "2025/07/01"
-  },
-  {
-    "timestamp": "2:27:20",
-    "original": "木魚",
-    "reading": "きざかな",
-    "context": "",
-    "videoTitle": "【 朝活 / 雑談 】 おはよう300人目標☀️7月最初のおはよう言わせてください！初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=o1d_wCv96sc&t=8840s",
     "date": "2025/07/01"
   },
   {
@@ -10585,15 +10819,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "1:43:22",
-    "original": "旗魚鮪",
-    "reading": "はたけ",
-    "context": "",
-    "videoTitle": "【 雑談 / freetalk 】 初見さん・ROM勢さんも大歓迎✨️夜にまったりお話しよ～！【 真白猫ミミィ / vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=JjO3wckk9zQ&t=6202s",
-    "date": "2025/06/10"
-  },
-  {
-    "timestamp": "1:43:22",
     "original": "濃霧",
     "reading": "のうぎり",
     "context": "",
@@ -10755,21 +10980,21 @@ const dictionaryData = [
     "date": "2025/06/07"
   },
   {
+    "timestamp": "46:00",
+    "original": "蛇蝎",
+    "reading": "だだく",
+    "context": "",
+    "videoTitle": "୨୧ 朝活 / 雑談  ୨୧ おはよう400人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=Qe_5D4_XONg&t=2760s",
+    "date": "2025/06/06"
+  },
+  {
     "timestamp": "1:32:22",
     "original": "高千穂峡",
     "reading": "たかせんほさき",
     "context": "",
     "videoTitle": "୨୧ 朝活 / 雑談  ୨୧ おはよう400人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=Qe_5D4_XONg&t=5542s",
-    "date": "2025/06/06"
-  },
-  {
-    "timestamp": "2:16:33",
-    "original": "不躾",
-    "reading": "ふびん",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談  ୨୧ おはよう400人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=Qe_5D4_XONg&t=8193s",
     "date": "2025/06/06"
   },
   {
@@ -10908,6 +11133,15 @@ const dictionaryData = [
     "date": "2025/06/05"
   },
   {
+    "timestamp": "2:12:32",
+    "original": "鈴鹿",
+    "reading": "すずしか",
+    "context": "",
+    "videoTitle": "୨୧ 飲酒 / 雑談  ୨୧ 初見さん・ROM勢さんも大歓迎✨️お酒呑むぞおおおおおおおお！！！【 #真白猫ミミィ / #vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=Txodd_TB98A&t=7952s",
+    "date": "2025/06/05"
+  },
+  {
     "timestamp": "2:23:42",
     "original": "筑波",
     "reading": "きくば",
@@ -10915,6 +11149,15 @@ const dictionaryData = [
     "videoTitle": "୨୧ 飲酒 / 雑談  ୨୧ 初見さん・ROM勢さんも大歓迎✨️お酒呑むぞおおおおおおおお！！！【 #真白猫ミミィ / #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=Txodd_TB98A&t=8622s",
     "date": "2025/06/05"
+  },
+  {
+    "timestamp": "24:32",
+    "original": "肥し",
+    "reading": "たやし",
+    "context": "",
+    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう×5回と初見さん×15回で有酸素運動（ステッパー）頑張ります💪☀️初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=WmmQCql-Y4c&t=1472s",
+    "date": "2025/06/04"
   },
   {
     "timestamp": "2:24:41",
@@ -11206,15 +11449,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "2:57:16",
-    "original": "既出",
-    "reading": "きで",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう300人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎です✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=98ZsUd1WyyI&t=10636s",
-    "date": "2025/05/23"
-  },
-  {
-    "timestamp": "2:57:16",
     "original": "鬼灯",
     "reading": "きとう",
     "context": "",
@@ -11229,15 +11463,6 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎です✨️【 #真白猫ミミィ / #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=RdO-rh8FCUg&t=3020s",
-    "date": "2025/05/22"
-  },
-  {
-    "timestamp": "55:06",
-    "original": "管轄",
-    "reading": "かんがい",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎です✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=RdO-rh8FCUg&t=3306s",
     "date": "2025/05/22"
   },
   {
@@ -11382,15 +11607,6 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎です✨️【 #真白猫ミミィ / #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=Zep6FHxcpmg&t=5882s",
-    "date": "2025/05/19"
-  },
-  {
-    "timestamp": "2:26:06",
-    "original": "背表紙",
-    "reading": "せひょうし",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎です✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=Zep6FHxcpmg&t=8766s",
     "date": "2025/05/19"
   },
   {
@@ -11620,15 +11836,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "2:08:35",
-    "original": "不履行",
-    "reading": "ふふぎょう",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=Q3kdZkwYpOg&t=7715s",
-    "date": "2025/05/08"
-  },
-  {
-    "timestamp": "2:08:35",
     "original": "車載機",
     "reading": "しゃしゃいき",
     "context": "",
@@ -11755,24 +11962,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "24:32",
-    "original": "誓約",
-    "reading": "けいやく",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう350人目標☀️まったり関西弁でお話してます！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=MOE5lCAWJ1I&t=1472s",
-    "date": "2025/05/07"
-  },
-  {
-    "timestamp": "24:32",
-    "original": "肥し",
-    "reading": "たやし",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう350人目標☀️まったり関西弁でお話してます！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=MOE5lCAWJ1I&t=1472s",
-    "date": "2025/05/07"
-  },
-  {
-    "timestamp": "24:32",
     "original": "法則性",
     "reading": "きそくせい",
     "context": "",
@@ -11805,15 +11994,6 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400→450人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=QrZVWaIAhyY&t=8650s",
-    "date": "2025/05/06"
-  },
-  {
-    "timestamp": "2:55:47",
-    "original": "連日",
-    "reading": "れんにち",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400→450人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=QrZVWaIAhyY&t=10547s",
     "date": "2025/05/06"
   },
   {
@@ -11931,15 +12111,6 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう300人目標☀️9時までまったりお話しよ～！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=9EUWh-PX_Fs&t=3171s",
-    "date": "2025/04/29"
-  },
-  {
-    "timestamp": "59:24",
-    "original": "最大手",
-    "reading": "さいだいて",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう300人目標☀️9時までまったりお話しよ～！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=9EUWh-PX_Fs&t=3564s",
     "date": "2025/04/29"
   },
   {
@@ -12067,15 +12238,6 @@ const dictionaryData = [
     "videoTitle": "୨୧ 飲酒 / 雑談 ୨୧ お酒呑みながらまったりお話してます！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=KQJUTiXcjs4&t=8265s",
     "date": "2025/04/27"
-  },
-  {
-    "timestamp": "1:19:14",
-    "original": "取り繕う",
-    "reading": "とりまとう",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう300人目標☀️今日もまったりお話してます！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=eIgZE3boe4A&t=4754s",
-    "date": "2025/04/25"
   },
   {
     "timestamp": "1:19:14",
@@ -12331,15 +12493,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "2:43:46",
-    "original": "自生",
-    "reading": "じしょう",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=g67w8PZiilw&t=9826s",
-    "date": "2025/04/21"
-  },
-  {
-    "timestamp": "2:43:46",
     "original": "買い溜め",
     "reading": "かいしめ",
     "context": "",
@@ -12363,15 +12516,6 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=g67w8PZiilw&t=12213s",
-    "date": "2025/04/21"
-  },
-  {
-    "timestamp": "3:30:30",
-    "original": "天城越え",
-    "reading": "あましろごえ",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=g67w8PZiilw&t=12630s",
     "date": "2025/04/21"
   },
   {
@@ -12435,15 +12579,6 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "✦ 漢字でGO! ✦ 7ヶ月ぶりに漢字テスト頑張るぞおおお！目指せ満点！🔥【 #真白猫ミミィ / #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=Pm74kZaxMm0&t=2137s",
-    "date": "2025/04/20"
-  },
-  {
-    "timestamp": "46:00",
-    "original": "蛇蝎",
-    "reading": "だだく",
-    "context": "",
-    "videoTitle": "✦ 漢字でGO! ✦ 7ヶ月ぶりに漢字テスト頑張るぞおおお！目指せ満点！🔥【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=Pm74kZaxMm0&t=2760s",
     "date": "2025/04/20"
   },
   {
@@ -12844,15 +12979,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "3:04:41",
-    "original": "叶 匠壽庵",
-    "reading": "かなえたくあん",
-    "context": "",
-    "videoTitle": "✦ 漢字でGO! ✦ 7ヶ月ぶりに漢字テスト頑張るぞおおお！目指せ満点！🔥【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=Pm74kZaxMm0&t=11081s",
-    "date": "2025/04/20"
-  },
-  {
-    "timestamp": "3:04:41",
     "original": "珠玉",
     "reading": "くすだま",
     "context": "",
@@ -12930,15 +13056,6 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "✦ 漢字でGO! ✦ 7ヶ月ぶりに漢字テスト頑張るぞおおお！目指せ満点！🔥【 #真白猫ミミィ / #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=Pm74kZaxMm0&t=12132s",
-    "date": "2025/04/20"
-  },
-  {
-    "timestamp": "3:24:23",
-    "original": "勇猛果敢",
-    "reading": "ゆうもつかじつ",
-    "context": "",
-    "videoTitle": "✦ 漢字でGO! ✦ 7ヶ月ぶりに漢字テスト頑張るぞおおお！目指せ満点！🔥【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=Pm74kZaxMm0&t=12263s",
     "date": "2025/04/20"
   },
   {
@@ -13222,29 +13339,11 @@ const dictionaryData = [
   },
   {
     "timestamp": "1:51:05",
-    "original": "夕陽",
-    "reading": "ゆうび",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400人目標☀️今日もまったりお話してます！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=BDncsCSFfAo&t=6665s",
-    "date": "2025/04/16"
-  },
-  {
-    "timestamp": "1:51:05",
     "original": "炊事",
     "reading": "はんじ",
     "context": "",
     "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400人目標☀️今日もまったりお話してます！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=BDncsCSFfAo&t=6665s",
-    "date": "2025/04/16"
-  },
-  {
-    "timestamp": "3:07:03",
-    "original": "alien",
-    "reading": "あれん",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400人目標☀️今日もまったりお話してます！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=BDncsCSFfAo&t=11223s",
     "date": "2025/04/16"
   },
   {
@@ -13321,15 +13420,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "1:21:41",
-    "original": "暦",
-    "reading": "れき",
-    "context": "",
-    "videoTitle": "୨୧ 昼活 / 雑談 ୨୧ 挨拶200人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=8E8Lc8Qs33s&t=4901s",
-    "date": "2025/04/13"
-  },
-  {
-    "timestamp": "1:21:41",
     "original": "煮沸消毒",
     "reading": "にふ",
     "context": "",
@@ -13362,15 +13452,6 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう×1円と初見さん×5円と高評価×1円でランチ代決定🍵✨️初見さん・ROM勢さんも大歓迎🌟【 #真白猫ミミィ / #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=GinKBvfaXLc&t=5038s",
-    "date": "2025/04/12"
-  },
-  {
-    "timestamp": "1:39:44",
-    "original": "東奔",
-    "reading": "とうほう",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう×1円と初見さん×5円と高評価×1円でランチ代決定🍵✨️初見さん・ROM勢さんも大歓迎🌟【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=GinKBvfaXLc&t=5984s",
     "date": "2025/04/12"
   },
   {
@@ -13618,15 +13699,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "1:09:12",
-    "original": "遠出",
-    "reading": "えんしゅつ",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400人目標☀️4月最初のおはようください！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=mjZ0jO8BLCY&t=4152s",
-    "date": "2025/04/01"
-  },
-  {
-    "timestamp": "1:09:12",
     "original": "遡行",
     "reading": "ぎゃっこう",
     "context": "",
@@ -13780,15 +13852,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "1:01:27",
-    "original": "神田川",
-    "reading": "かねだがわ",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=IpxvEv04Xak&t=3687s",
-    "date": "2025/03/25"
-  },
-  {
-    "timestamp": "1:01:27",
     "original": "愉悦",
     "reading": "ゆかい",
     "context": "",
@@ -13858,15 +13921,6 @@ const dictionaryData = [
     "videoTitle": "୨୧ 雑談 ୨୧ バグによりゲームが進められないため雑談に変更しました🙇‍♀️初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=l03hiOqL_R4&t=11770s",
     "date": "2025/03/23"
-  },
-  {
-    "timestamp": "2:12:32",
-    "original": "鈴鹿",
-    "reading": "すずしか",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=jCq_KYuYCpw&t=7952s",
-    "date": "2025/03/21"
   },
   {
     "timestamp": "2:12:32",
@@ -14118,15 +14172,6 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう300人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=19cg25xs97U&t=7022s",
-    "date": "2025/03/11"
-  },
-  {
-    "timestamp": "2:05:01",
-    "original": "辻斬り",
-    "reading": "じんぎり",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう300人目標☀️みんなのお名前呼ばせてください！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=19cg25xs97U&t=7501s",
     "date": "2025/03/11"
   },
   {
@@ -14410,15 +14455,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "2:48:45",
-    "original": "段階",
-    "reading": "かいだん",
-    "context": "",
-    "videoTitle": "୨୧ 朝活 / 雑談 ୨୧ おはよう400人目標☀️関西弁でまったり雑談してます！初見さん・ROM勢さんも大歓迎✨️【 #真白猫ミミィ / #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=Rntrl2sAbCM&t=10125s",
-    "date": "2025/03/06"
-  },
-  {
-    "timestamp": "2:48:45",
     "original": "脱脂粉乳",
     "reading": "だつぼう",
     "context": "",
@@ -14644,15 +14680,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "2:27:34",
-    "original": "回覧板",
-    "reading": "かんらんばん",
-    "context": "",
-    "videoTitle": "✦ 朝活 / 雑談 ✦ 高評価500目標🤍関西弁でまったり雑談してます💭初見さん・ROM勢さんも大歓迎🐈‍⬛【 #真白猫ミミィ #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=J5W4sIwQiW8&t=8854s",
-    "date": "2025/02/08"
-  },
-  {
-    "timestamp": "2:27:34",
     "original": "下道",
     "reading": "げどう",
     "context": "",
@@ -14724,6 +14751,15 @@ const dictionaryData = [
     "date": "2025/01/23"
   },
   {
+    "timestamp": "1:02:02",
+    "original": "抱腹絶倒",
+    "reading": "だっぷくぜんとつ",
+    "context": "",
+    "videoTitle": "✦ 朝活 / 雑談 ✦ 初見さん・ROM勢さんも大歓迎☀️関西弁でのんびり雑談してます💭【 #真白猫ミミィ #vtuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=E4ObJ_ShEV0&t=3722s",
+    "date": "2025/01/22"
+  },
+  {
     "timestamp": "3:23:01",
     "original": "青果",
     "reading": "あおか",
@@ -14788,15 +14824,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "1:02:02",
-    "original": "抱腹絶倒",
-    "reading": "だっぷくぜんとつ",
-    "context": "",
-    "videoTitle": "✦ 朝活 / 雑談 ✦ おはよう300人目標☀️のんびりお話してます💭初見さん・ROM勢さんも大歓迎🌸【 #真白猫ミミィ #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=1HX6ldhSbFc&t=3722s",
-    "date": "2025/01/11"
-  },
-  {
-    "timestamp": "1:02:02",
     "original": "幕張",
     "reading": "だんまく",
     "context": "",
@@ -14838,15 +14865,6 @@ const dictionaryData = [
     "context": "",
     "videoTitle": "✦ 朝活 / 雑談 ✦ おはよう300人目標☀️関西弁でのんびり雑談してます💭初見さん・ROM勢さんも大歓迎🌸【 #真白猫ミミィ #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=CSDHe6ky5ec&t=6955s",
-    "date": "2025/01/10"
-  },
-  {
-    "timestamp": "2:25:14",
-    "original": "承太郎",
-    "reading": "しょうたろう",
-    "context": "",
-    "videoTitle": "✦ 朝活 / 雑談 ✦ おはよう300人目標☀️関西弁でのんびり雑談してます💭初見さん・ROM勢さんも大歓迎🌸【 #真白猫ミミィ #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=CSDHe6ky5ec&t=8714s",
     "date": "2025/01/10"
   },
   {
@@ -14968,15 +14986,6 @@ const dictionaryData = [
   },
   {
     "timestamp": "1:46:37",
-    "original": "元帥",
-    "reading": "げんし",
-    "context": "",
-    "videoTitle": "✦ 朝活 / 雑談 ✦ おはよう331人目標☀️関西弁でのんびりお話してます💭初見さん・ROM勢さんも大歓迎🌸【 #真白猫ミミィ #vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=Jf50vDK2mDI&t=6397s",
-    "date": "2025/01/06"
-  },
-  {
-    "timestamp": "1:46:37",
     "original": "万華鏡",
     "reading": "まんびきょう",
     "context": "",
@@ -15046,15 +15055,6 @@ const dictionaryData = [
     "videoTitle": "✦ 朝活 / 雑談 ✦ 初見さん・ROM勢さんも大歓迎☀️今年最初の朝活配信です🎍2025年もよろしくお願いします🌸【 #真白猫ミミィ #vtuber 】",
     "videoUrl": "https://www.youtube.com/watch?v=acaVjjcRgjk&t=13322s",
     "date": "2025/01/03"
-  },
-  {
-    "timestamp": "1:50:57",
-    "original": "今昔物語",
-    "reading": "こんじき",
-    "context": "",
-    "videoTitle": "✦ 朝活 / 雑談 ✦ おはよう300目標🐣関西弁でまったり雑談してます💭初見さん・ROM勢さんも大歓迎です🌷【#真白猫ミミィ #Vtuber 】",
-    "videoUrl": "https://www.youtube.com/watch?v=OjunNq0TDNE&t=6657s",
-    "date": "2024/11/19"
   },
   {
     "timestamp": "1:50:57",
