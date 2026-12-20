@@ -1,5 +1,41 @@
 const dictionaryData = [
   {
+    "timestamp": "40:02",
+    "original": "師走",
+    "reading": "しそう",
+    "context": "",
+    "videoTitle": "12/18【 朝活 / 雑談 】おはよう300人目標☀️ゆるっと関西弁で雑談中💭初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / VTuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=kib86L2_5WY&t=2402s",
+    "date": "2026/12/18"
+  },
+  {
+    "timestamp": "1:39:43",
+    "original": "リーサル",
+    "reading": "リサール",
+    "context": "",
+    "videoTitle": "12/18【 朝活 / 雑談 】おはよう300人目標☀️ゆるっと関西弁で雑談中💭初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / VTuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=kib86L2_5WY&t=5983s",
+    "date": "2026/12/18"
+  },
+  {
+    "timestamp": "3:44:50",
+    "original": "わさび",
+    "reading": "からあげ",
+    "context": "",
+    "videoTitle": "12/18【 朝活 / 雑談 】おはよう300人目標☀️ゆるっと関西弁で雑談中💭初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / VTuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=kib86L2_5WY&t=13490s",
+    "date": "2026/12/18"
+  },
+  {
+    "timestamp": "20:34",
+    "original": "茹だる",
+    "reading": "ゆでだる",
+    "context": "",
+    "videoTitle": "12/11【 歌枠 / KARAOKE 】今年最後の歌枠！今回もめちゃめちゃ緊張してます🙏【 真白猫ミミィ / VTuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=joZYC7tlyGg&t=1234s",
+    "date": "2026/12/11"
+  },
+  {
     "timestamp": "2:33:16",
     "original": "署名",
     "reading": "ちょめい",
