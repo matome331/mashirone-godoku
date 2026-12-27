@@ -1,5 +1,14 @@
 const dictionaryData = [
   {
+    "timestamp": "23:23",
+    "original": "馬車馬",
+    "reading": "うまぐるま",
+    "context": "",
+    "videoTitle": "12/25【 朝活 / 雑談 】おはよう300人目標☀️関西弁でまったり雑談中💭初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / VTuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=Jye2_StrPZY&t=1403s",
+    "date": "2026/12/25"
+  },
+  {
     "timestamp": "40:02",
     "original": "師走",
     "reading": "しそう",
