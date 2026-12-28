@@ -9,6 +9,24 @@ const dictionaryData = [
     "date": "2026/12/25"
   },
   {
+    "timestamp": "38:58",
+    "original": "負債",
+    "reading": "ふせき",
+    "context": "",
+    "videoTitle": "12/20【 昼活 / 雑談 】高評価300目標！ゆるっと関西弁で雑談中💭初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / VTuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=C4_BUPhDzjc&t=2338s",
+    "date": "2026/12/20"
+  },
+  {
+    "timestamp": "1:35:26",
+    "original": "大吟醸",
+    "reading": "だいきんちょう",
+    "context": "",
+    "videoTitle": "12/20【 昼活 / 雑談 】高評価300目標！ゆるっと関西弁で雑談中💭初見さん・ROM勢さんも大歓迎✨️【 真白猫ミミィ / VTuber 】",
+    "videoUrl": "https://www.youtube.com/watch?v=C4_BUPhDzjc&t=5726s",
+    "date": "2026/12/20"
+  },
+  {
     "timestamp": "40:02",
     "original": "師走",
     "reading": "しそう",
